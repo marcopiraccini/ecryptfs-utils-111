@@ -1,0 +1,126 @@
+# Autotools generated files
+Makefile
+Makefile.in
+/aclocal.m4
+/autom4te.cache/
+/compile
+/config.guess
+/config.h
+/config.h.in
+/config.log
+/config.status
+/config.sub
+/configure
+/depcomp
+/install-sh
+/libtool
+/ltmain.sh
+/missing
+/stamp-h1
+.deps/
+.dirstamp
+.libs/
+
+# Build artifacts
+*.o
+*.lo
+*.la
+*.a
+*.so
+*.so.*
+*.dylib
+
+# Compiled executables
+src/utils/ecryptfs-manager
+src/utils/ecryptfs-wrap-passphrase
+src/utils/ecryptfs-unwrap-passphrase
+src/utils/ecryptfs-insert-wrapped-passphrase-into-keyring
+src/utils/ecryptfs-rewrap-passphrase
+src/utils/ecryptfs-add-passphrase
+src/utils/ecryptfs-stat
+src/utils/mount.ecryptfs
+src/utils/umount.ecryptfs
+src/utils/mount.ecryptfs_private
+src/utils/test
+src/daemon/ecryptfsd
+tests/lib/etl-add-passphrase-key-to-keyring
+
+# SWIG generated files
+src/libecryptfs-swig/libecryptfs_wrap.c
+src/libecryptfs-swig/libecryptfs.py
+src/libecryptfs-swig/libecryptfs.pyc
+src/libecryptfs-swig/_libecryptfs.so
+
+# pkg-config files
+*.pc
+
+# Python bytecode
+*.pyc
+*.pyo
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor/IDE files
+*~
+*.swp
+*.swo
+*.swn
+.*.swp
+.*.swo
+.*.swn
+*.bak
+*.orig
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# Backup files
+*~
+*.backup
+*.tmp
+
+# Distribution files
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+*.deb
+*.rpm
+
+# Documentation build artifacts
+doc/**/*.html
+doc/**/*.pdf
+doc/**/*.aux
+doc/**/*.log
+
+# Test artifacts
+*.trs
+*.log
+test-driver
+
+# Locale/translation files (compiled)
+po/*.gmo
+po/*.mo
+po/POTFILES
+po/stamp-po
+po/.intltool-merge-cache
+
+# libtool files
+*.la
+
+# Core dumps
+core
+core.*
+vgcore.*
+
+# Temporary files
+.tmp
+tmp/
+
+# OS specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
